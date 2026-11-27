@@ -8,33 +8,34 @@
         "type": "tabs",
         "children": [
           {
-            "id": "ae9fa11873827b9f",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "@ROADMAP/placement.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "placement"
-            }
-          },
-          {
             "id": "da793eec89230137",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "PYTHON/2.variable , data types and print().md",
+                "file": "COMPUTER ARCHITECTURE & ORGANIZATION/6.memory and cache.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2.variable , data types and print()"
+              "title": "6.memory and cache"
+            }
+          },
+          {
+            "id": "89053519ca055afd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "COMPUTER ARCHITECTURE & ORGANIZATION/0.syllabus and resources.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "0.syllabus and resources"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -68,7 +69,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "archite",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -204,43 +205,43 @@
   },
   "active": "da793eec89230137",
   "lastOpenFiles": [
+    "COMPUTER ARCHITECTURE & ORGANIZATION/5. IO organization.md",
+    "COMPUTER ARCHITECTURE & ORGANIZATION/0.syllabus and resources.md",
+    "COMPUTER ARCHITECTURE & ORGANIZATION/4.cpu , data-path & control unit.md",
+    "COMPUTER ARCHITECTURE & ORGANIZATION/7.pipline.md",
+    "COMPUTER ARCHITECTURE & ORGANIZATION/6.memory and cache.md",
+    "COMPUTER ARCHITECTURE & ORGANIZATION/3.instruction & addrssing modes.md",
+    "@ROADMAP/placement.md",
+    "COMPUTER ARCHITECTURE & ORGANIZATION/1.Introduction.md",
+    "COMPUTER ARCHITECTURE & ORGANIZATION/2.basic of computer system & microoperation.md",
+    "COMPUTER ARCHITECTURE & ORGANIZATION/iit sir/z2.the Language of Bits.md",
+    "COMPUTER ARCHITECTURE & ORGANIZATION/$questions.md",
+    "SHELL SCRIPTING/1. Introduction.md",
+    "Screenshot From 2026-11-14 14-39-34p.png",
+    "CPP/STL/vector.md",
+    "C/8.structure , union , enum.md",
+    "C/7.function.md",
+    "C/6. pointer.md",
+    "C/5.array and string.md",
+    "C/3.data type , variable and input-output.md",
+    "PYTHON/4.control statement.md",
+    "PYTHON/3. modules ,keywords , operators  , input().md",
+    "PYTHON/2.variable , data types and print().md",
+    "PYTHON/6.class and object.md",
+    "PYTHON/7.file I-O.md",
+    "PYTHON/5.function.md",
     "PYTHON/1.introduction.md",
     "PYTHON/0.syllabus and resources.md",
-    "SEM 1/OT.md",
-    "SEM 1/COA.md",
-    "SEM 1/MFCS.md",
-    "SEM 1/PYTHON.md",
-    "C/6. pointer.md",
     "Pasted image 20261115123149.png",
-    "C/7.function.md",
     "Screenshot From 2026-11-14 16-09-43.png",
     "Pasted image 20261114154129.png",
     "Screenshot From 2026-11-14 15-28-40.png",
     "Pasted image 20261114152343.png",
-    "C/9.constant literal and macros.md",
-    "C/8.structure , union , enum.md",
-    "C/5.array and string.md",
-    "C/3.data type , variable and input-output.md",
     "Screenshot From 2026-11-14 15-03-34.png",
-    "Screenshot From 2026-11-14 14-39-34p.png",
     "Screenshot From 2026-11-14 14-39-34.png",
     "Pasted image 20261108223559.png",
     "_resource/Screenshot From 2026-11-14 14-39-34.png",
     "Screenshot From 2026-11-14 14-39-34.xcf",
-    "C/9.string.md",
-    "C/10.dynamic memory allocation.md",
-    "DSA/Algorithms/11. recursion.md",
-    "C/4.branching or control statement.md",
-    "DSA/7.tree.md",
-    "DSA/4.linked list.md",
-    "DSA/6.stack.md",
-    "DSA/5.queue.md",
-    "DSA/3.array.md",
-    "DSA/Introduction.md",
-    "JAVA/14.collection framwork.md",
-    "DSA/1.introduction.md",
-    "DSA/0.syllabus & resources.md",
-    "C/1.introduction.md",
     "CPP/STL",
     "@ROADMAP",
     "protonvpn-stable-release_1.0.10_all.deb",
