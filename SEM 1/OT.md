@@ -1,4 +1,5 @@
-- BOOK : hamdy a taha , "operational research : an introduction" 
+- BOOK : hamdy a taha , "operational research : an introduction"
+- YT : mathpod , start practicing
 **MODULE 1 : INTRODUCTION 
 - LPP
 - Formation of LPP
